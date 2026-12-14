@@ -1,0 +1,106 @@
+:root {
+  
+  --void: #07090f;
+  --bg-deep: #0c1018;
+  --panel: #141a24;
+  --panel-2: #1a2230;
+  --panel-3: #222b3a;
+  --edge: #3a4558;
+  --edge-bright: #6d7b93;
+  --gilt: #c6a35a;
+  --gilt-dim: #8f7437;
+  --crystal: #5eb6d8;
+  --crystal-dim: #2f6f8a;
+  --text: #e7eaf0;
+  --muted: #8b95a8;
+  --danger: #d0655f;
+  --danger-dim: #7a3430;
+  --warn: #d0a45a;
+  --ok: #6fae7d;
+  --radius: 4px;
+  --font-display: 'Cinzel', serif;
+  --font-body: 'Outfit', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--void);
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: var(--text);
+  font-family: var(--font-body);
+  background-color: var(--void);
+  background-image:
+    linear-gradient(180deg, rgba(7, 9, 15, 0.72) 0%, rgba(7, 9, 15, 0.88) 45%, rgba(7, 9, 15, 0.94) 100%),
+    radial-gradient(ellipse 900px 480px at 50% -10%, rgba(94, 182, 216, 0.14), transparent 55%),
+    url('/media/aether-bg.jpg');
+  background-size: cover, auto, cover;
+  background-position: center, center, center top;
+  background-attachment: fixed, fixed, fixed;
+  background-repeat: no-repeat;
+}
+
+#app {
+  background: transparent;
+  min-height: 100%;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+code {
+  font-family: var(--font-mono);
+}
+
+.ff-frame {
+  position: relative;
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--edge);
+  box-shadow:
+    inset 0 1px 0 rgba(198, 163, 90, 0.12),
+    inset 0 0 0 1px rgba(0, 0, 0, 0.35);
+}
+
+.ff-frame::before,
+.ff-frame::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: var(--gilt);
+  border-style: solid;
+  pointer-events: none;
+  opacity: 0.85;
+}
+
+.ff-frame::before {
+  top: 3px;
+  left: 3px;
+  border-width: 1.5px 0 0 1.5px;
+}
+
+.ff-frame::after {
+  bottom: 3px;
+  right: 3px;
+  border-width: 0 1.5px 1.5px 0;
+}

@@ -1,0 +1,6 @@
+RealmOps media credits
+
+User-provided FF UI icon sheets (local demo only):
+- public/media/ff/*.png (cropped from user-supplied PNGs)
+
+Also retained atmospheric assets under public/media/ for login/background.
